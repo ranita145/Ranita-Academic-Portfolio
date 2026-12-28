@@ -47,7 +47,7 @@ This portfolio documents my academic work in exploratory data analysis, dashboar
 
 | Project | Coursework & Role | Methods & Tools | Project Overview | Project Links |
 | --- | --- | --- | --- | --- |
-| **Enterprise Architecture Design for PT Jasa Marga (Persero) Tbk** | Enterprise Architecture · Team Case Study · Sep–Dec 2026 | TOGAF ADM, BDAT, gap analysis, requirements management, IT governance, migration planning | Contributed to an academic case study assessing baseline and target business, data, application and technology architectures. Developed a proposed migration roadmap of eight projects across four implementation waves to support a transition toward Multi-Lane Free Flow (MLFF) toll systems. | Case study to be linked |
+| **Enterprise Architecture Design for PT Jasa Marga (Persero) Tbk** | Enterprise Architecture · Team Case Study · Sep–Dec 2026 | TOGAF ADM, BDAT, gap analysis, requirements management, IT governance, migration planning | Contributed to an academic case study assessing baseline and target business, data, application and technology architectures. Developed a proposed migration roadmap of eight projects across four implementation waves to support a transition toward Multi-Lane Free Flow (MLFF) toll systems. | [GitHub Repository](https://github.com/ranita145/Jasa-Marga-Enterprise-Architecture) |
 
 ---
 
