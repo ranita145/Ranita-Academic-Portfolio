@@ -66,6 +66,4 @@ This portfolio documents my academic work in exploratory data analysis, dashboar
 
 The projects presented here were completed as part of my undergraduate studies. Team projects reflect collaborative work; project leadership and individual work are identified where applicable. Reported metrics describe the corresponding academic experiments, not production or clinical validation.
 
-Project documentation and additional repository links will be added as they become available.
-
 <!-- Add your verified LinkedIn or personal GitHub profile URL here when ready. -->
