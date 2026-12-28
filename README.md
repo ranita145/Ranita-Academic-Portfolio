@@ -41,7 +41,7 @@ This portfolio documents my academic work in exploratory data analysis, dashboar
 
 | Project | Coursework & Role | Methods & Tools | Project Overview | Project Links |
 | --- | --- | --- | --- | --- |
-| **Database Development Lab — Weeks 1–14** | Database Development · Lab Coursework · Feb–May 2026 | Oracle SQL, PL/SQL, SQL Developer, DDL, DML, cursors, procedures, functions, packages, triggers | Completed structured database programming exercises covering database objects, data manipulation, control structures, exception handling, reusable procedures and functions, packages, triggers and compiler settings. Also practised building a database-backed shopping application with product, order and cart pages. | Lab documentation to be linked |
+| **Database Development Lab — Weeks 1–14** | Database Development · Lab Coursework · Feb–May 2026 | Oracle SQL, PL/SQL, SQL Developer, DDL, DML, cursors, procedures, functions, packages, triggers | Completed structured database programming exercises covering database objects, data manipulation, control structures, exception handling, reusable procedures and functions, packages, triggers and compiler settings. Also practised building a database-backed shopping application with product, order and cart pages. | [GitHub Repository](https://github.com/ranita145/SQL-Database-Development) |
 
 ## Enterprise Architecture
 
