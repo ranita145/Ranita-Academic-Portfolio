@@ -20,6 +20,7 @@ This portfolio documents my academic work in exploratory data analysis, dashboar
 | Project | Coursework & Role | Methods & Tools | Project Overview | Project Links |
 | --- | --- | --- | --- | --- |
 | **Global Earthquake Data Visualization and Analysis** | Data Visualization · Project Leader · Feb–Jun 2026 | Python, Pandas, Google Colab, Tableau, geospatial analysis, forecasting, clustering, data storytelling | Led a four-member team in analysing 782 earthquake records from 2001–2022. Developed three interactive Tableau dashboards to explore geographic patterns, historical trends and clusters, and coordinated dashboard validation and final reporting. | [GitHub Repository](https://github.com/ranita145/Global-Earthquake-Analysis) · [Tableau Public](https://public.tableau.com/app/profile/ranita.kols/viz/Earthquake-Analytics-Public-Fixed/EarthquakeStory) |
+| **CLARE Laundry – Customer Visit Forecasting** | Data Analysis · Team Member · Sep–Dec 2025 | Python, Pandas, NumPy, Jupyter Notebook, Tableau, ARIMA, Holt-Winters, time series forecasting | Analyzed 1,277 transaction records across 82 days to identify customer activity patterns. Developed ARIMA and Holt-Winters forecasting models, evaluated performance using MAE, RMSE, and MAPE, and translated analytical findings into insights for operational planning. | [GitHub Repository](https://github.com/ranita145/CLARE-Laundry-Forecasting) |
 
 ## Machine Learning
 
